@@ -1,21 +1,39 @@
 <!DOCTYPE html>
 <html>
 <head>
- <link rel="stylesheet" href="./main.css">
- <title>
-  Title of page goes here
- </title>
+ <script>
+  var title="#TITLE#";
+ </script>
 
- <script src="./script.js"></script>
+  <script> document.write("<title>"+title+"</title>");</script>
+
+
+<script src="./script.js"></script>
 </head>
 <body>
- <h1 style="text-align:center;"> Page header </h1>
+<header>
+<nav> <!-- Navigation Section  -->
+ <ul>
+    <li><a href="./">Chapter 03 Homepage</a></li>
+ </ul>
+</nav>
+</header>
+ <h1 style="text-align:center;"> <script>document.write(title);</script> Page </h1>
 
- <!-- Start of your Script code -->
+ <!-- Start of your Script code-->
  <script>
+
 
 
  </script>
  <!-- End of your Script code -->
+
+<footer>
+ <nav> <!-- This is the site map -->
+  <ul>
+    <li><a href="./">Chapter 03 Homepage</a></li>
+  </ul>
+ </nav>
+</footer>
 </body>
 </html>
