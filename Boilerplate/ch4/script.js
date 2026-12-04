@@ -1,4 +1,5 @@
-var menu = '<ul>
+var menu = `
+<ul>
 <li><a href="01-Example.html">Example</a></li>
 <li><a href="02-Elemnt.html">Elements</a></li>
 <li><a href="03-Function.html">Function</a></li>
@@ -15,4 +16,5 @@ var menu = '<ul>
 <li><a href="14-Test.html">Testing Objects</a></li>
 <li><a href="15-JSForms.html">JS Forms</a></li>
 <li><a href="16-JSFormsV.html">Form Validation</a></li>
-</ul>';
+</ul>
+`;

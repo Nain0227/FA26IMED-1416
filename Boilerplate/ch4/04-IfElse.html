@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <script>
+  var title="If and Else Statements";
+ </script>
+
+  <script> document.write("<title>"+title+"</title>");</script>
+
+
+<script src="./script.js"></script>
+</head>
+<body>
+<header>
+<nav> <!-- Navigation Section  -->
+ <ul>
+    <li><a href="./index.html">Chapter 04 Homepage</a></li>
+ </ul>
+</nav>
+</header>
+ <h1 style="text-align:center;"> <script>document.write(title);</script> Page </h1>
+
+ <h3 style="text-align:center;"> Check Stock Level</h3>
+ <button onclick="StockLevel()">Click Me</button>
+ <p id="stockStatus"></p>
+
+ <!-- Start of your Script code-->
+ <script>
+
+function StockLevel()
+{
+  var stock=5;
+  var reorder=10;
+  if(stock<reorder){
+    Alert="Low";
+  }
+  else if(stock<100)
+  {
+    Alert="Good";
+}
+else
+{
+  Alert="High";
+  }
+  document.getElementById("stockStatus").innerHTML=Alert;
+}
+
+ </script>
+ <!-- End of your Script code -->
+
+<footer>
+ <nav> <!-- This is the site map -->
+  <ul>
+    <li><a href="./index.html">Chapter 04 Homepage</a></li>
+  </ul>
+ </nav>
+</footer>
+</body>
+</html>
