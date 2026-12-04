@@ -15,4 +15,4 @@ var menu = '<ul>
 <li><a href="14-Test.html">Testing Objects</a></li>
 <li><a href="15-JSForms.html">JS Forms</a></li>
 <li><a href="16-JSFormsV.html">Form Validation</a></li>
-</ul>';'
+</ul>';
