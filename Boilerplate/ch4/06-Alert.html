@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+ <link rel="stylesheet" href="./main.css">
  <script>
   var title="Alert";
  </script>
@@ -11,29 +12,21 @@
 <script src="./script.js"></script>
 </head>
 <body>
-<header>
-<nav> <!-- Navigation Section  -->
- <ul>
-    <li><a href="./index.html">Chapter 04 Homepage</a></li>
- </ul>
-</nav>
-</header>
+ <script> document.write(menu); </script>
  <h1 style="text-align:center;"> <script>document.write(title);</script> Page </h1>
 
  <!-- Start of your Script code-->
  <script>
 
-
+function testAlert()
+{
+  alert("Please enter a valid email address!");
+}
 
  </script>
  <!-- End of your Script code -->
 
-<footer>
- <nav> <!-- This is the site map -->
-  <ul>
-    <li><a href="./index.html">Chapter 04 Homepage</a></li>
-  </ul>
- </nav>
-</footer>
+ <input type="button" onclick="testAlert()" value="Click Me">
+
 </body>
 </html>

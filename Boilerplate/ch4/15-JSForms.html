@@ -1,8 +1,16 @@
 <!DOCTYPE html>
 <html>
 <head>
+   <link rel="stylesheet" href="./main.css">
  <script>
-  var title="JSForms";
+  var title="JavaScript with HTML Forms";
+  function showData() {
+    oPopWin=window.open(",'Window1','toolbar=no,status=no,width=300,height=100')
+    message = "<ul><li><b>Name: </b>" + document.contactform.name.value;
+    message += "<li><b>E-mail: </b>" + document.contactform.email.value;
+    message += "<li><b>Cell No.: </b>" + document.contactformmobile.value + "</ul>";
+    oPopWin.document.write(message);
+  }
  </script>
 
   <script> document.write("<title>"+title+"</title>");</script>
@@ -11,13 +19,7 @@
 <script src="./script.js"></script>
 </head>
 <body>
-<header>
-<nav> <!-- Navigation Section  -->
- <ul>
-    <li><a href="./index.html">Chapter 04 Homepage</a></li>
- </ul>
-</nav>
-</header>
+ <script> document.write(menu); </script>
  <h1 style="text-align:center;"> <script>document.write(title);</script> Page </h1>
 
  <!-- Start of your Script code-->
@@ -27,13 +29,5 @@
 
  </script>
  <!-- End of your Script code -->
-
-<footer>
- <nav> <!-- This is the site map -->
-  <ul>
-    <li><a href="./index.html">Chapter 04 Homepage</a></li>
-  </ul>
- </nav>
-</footer>
 </body>
 </html>

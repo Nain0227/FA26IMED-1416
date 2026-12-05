@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html>
 <head>
+   <link rel="stylesheet" href="./main.css">
  <script>
-  var title="Function 2";
+  var title="Actual Functions";
  </script>
 
   <script> document.write("<title>"+title+"</title>");</script>
@@ -11,29 +12,27 @@
 <script src="./script.js"></script>
 </head>
 <body>
-<header>
-<nav> <!-- Navigation Section  -->
- <ul>
-    <li><a href="./index.html">Chapter 04 Homepage</a></li>
- </ul>
-</nav>
-</header>
+ <script> document.write(menu); </script>
  <h1 style="text-align:center;"> <script>document.write(title);</script> Page </h1>
+<button onclick="Greeting('Saad ','Welcome to the world of JS')">Click Me</button>
+
+<p>Call a function to perform mathematical operation</p>
+
+<p id="p1"></p>
 
  <!-- Start of your Script code-->
  <script>
 
+function Greeting(sName, sMessage){
+  alert("Hello " + sName + "," + sMessage);
+}
 
-
+function Add(x,y)
+{
+  return x+y;
+}
+document.getElementById("p1").innerHTML="Sum of 10 and 3 is: "+Add(10,3);
  </script>
  <!-- End of your Script code -->
-
-<footer>
- <nav> <!-- This is the site map -->
-  <ul>
-    <li><a href="./index.html">Chapter 04 Homepage</a></li>
-  </ul>
- </nav>
-</footer>
 </body>
 </html>

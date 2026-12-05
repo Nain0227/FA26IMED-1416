@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html>
 <head>
+   <link rel="stylesheet" href="./main.css">
  <script>
-  var title="Prompt";
+  var title="Prompt Window";
  </script>
 
   <script> document.write("<title>"+title+"</title>");</script>
@@ -11,29 +12,26 @@
 <script src="./script.js"></script>
 </head>
 <body>
-<header>
-<nav> <!-- Navigation Section  -->
- <ul>
-    <li><a href="./index.html">Chapter 04 Homepage</a></li>
- </ul>
-</nav>
-</header>
+ <script> document.write(menu); </script>
  <h1 style="text-align:center;"> <script>document.write(title);</script> Page </h1>
+ <button onclick="pBox()">Click me to bring up a Prompt Box</button>
+ <p id="p1"></p>
 
  <!-- Start of your Script code-->
  <script>
 
-
+function pBox()
+{
+  var msg;
+  var name=prompt("What is your name?","Enter Your Name");
+  if (name!=null)
+{
+  msg="Hello " + name + "! Welcome to the world of JS";
+  document.getElementById("p1").innerHTML=msg;
+}
+}
 
  </script>
  <!-- End of your Script code -->
-
-<footer>
- <nav> <!-- This is the site map -->
-  <ul>
-    <li><a href="./index.html">Chapter 04 Homepage</a></li>
-  </ul>
- </nav>
-</footer>
 </body>
 </html>

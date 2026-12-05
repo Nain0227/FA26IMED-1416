@@ -1,6 +1,6 @@
 var menu = `<ul>
  <li><a href="01-Example.html">Examples</a></li>
- <li><a href="02-Elements.html">Elements</a></li>
+ <li><a href="02-Element.html">Elements</a></li>
  <li><a href="03-Function.html">Function</a></li>
  <li><a href="04-IfElse.html">If/Else</a></li>
  <li><a href="05-Case.html">Case Switch</a></li>
