@@ -3,7 +3,15 @@
 <head>
    <link rel="stylesheet" href="./main.css">
  <script>
-  var title="JSFormsV";
+  var title="JavaScript with HTML Forms";
+  function checkData() {
+    if (document.contactform.name.value.length <1) {
+      alert ("Please enter your name");
+      document.contactform.name.focus();
+      return false;
+    }
+    return true;
+  }
  </script>
 
   <script> document.write("<title>"+title+"</title>");</script>
@@ -12,29 +20,19 @@
 <script src="./script.js"></script>
 </head>
 <body>
-<header>
-<nav> <!-- Navigation Section  -->
- <ul>
-    <li><a href="./index.html">Chapter 04 Homepage</a></li>
- </ul>
-</nav>
-</header>
+ <script> document.write(menu); </script>
  <h1 style="text-align:center;"> <script>document.write(title);</script> Page </h1>
-
- <!-- Start of your Script code-->
- <script>
-
-
-
- </script>
- <!-- End of your Script code -->
-
-<footer>
- <nav> <!-- This is the site map -->
-  <ul>
-    <li><a href="./index.html">Chapter 04 Homepage</a></li>
-  </ul>
- </nav>
-</footer>
+ <form name="contactform" onSubmit="return checkData();">
+  <fieldset>
+    <legend>Contact Information</legend>
+    <label>Name:<br>
+    <input type="text" name="name"></label><br>
+    <label>Email:<br>
+    <input type="text" name="email"></label><br>
+    <label>Cell No.:<br>
+    <input type="text" name="mobile"></label>
+  </fieldset>
+  <p><input type="SUBMIT" value="Submit"></p>
+ </form>
 </body>
 </html>
